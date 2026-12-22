@@ -1,0 +1,35 @@
+{
+  "origins": [
+    {
+      "origin": "North",
+      "facility": "A",
+      "distance_m": 3000.0,
+      "band": "high",
+      "residents": 100
+    },
+    {
+      "origin": "Central",
+      "facility": "A",
+      "distance_m": 8000.0,
+      "band": "moderate",
+      "residents": 45
+    },
+    {
+      "origin": "Gap",
+      "facility": "B",
+      "distance_m": 13000.0,
+      "band": "low",
+      "residents": 55
+    }
+  ],
+  "residents": {
+    "high": 100,
+    "moderate": 45,
+    "low": 55
+  },
+  "percent": {
+    "high": 50.0,
+    "moderate": 22.5,
+    "low": 27.5
+  }
+}
